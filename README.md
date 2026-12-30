@@ -2,7 +2,7 @@
 
 Résolution numérique d'une équation différentielle ordinaire du premier ordre avec les schémas d'Euler explicite et de Runge-Kutta 2, comparés à la solution exacte.
 
-Projet réalisé en Master 1 de Mathématiques Appliquées (parcours AMS, Université Paris-Saclay), à partir des travaux dirigés du cours « Programmation Orientée Objet pour le Calcul Scientifique ». Le sujet et l'architecture générale viennent de l'énoncé du cours.
+Projet réalisé en Master 1 de Mathématiques Appliquées (parcours AMS, Université Paris-Saclay), à partir des travaux dirigés du cours « Programmation Orientée Objet pour le Calcul Scientifique ». 
 
 ## Problème résolu
 
